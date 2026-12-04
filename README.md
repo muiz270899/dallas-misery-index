@@ -58,7 +58,7 @@ $$M_{\text{stakes}} = W_{\text{round}} \times W_{\text{window}} \times W_{\text{
 
 Closing point spreads from `games.csv` (`spread_line`, positive = home favored) are converted to pre-game implied win probabilities using the standard NFL normal scoring margin model ($\sigma = 13.45$ points):
 
-$$P_{\text{implied, home}} = \Phi\left(\frac{\text{spread\_line}}{13.45}\right), \quad P_{\text{implied, away}} = 1 - P_{\text{implied, home}}$$
+$$P_{\text{implied, home}} = \Phi\left(\frac{\text{spread line}}{13.45}\right), \quad P_{\text{implied, away}} = 1 - P_{\text{implied, home}}$$
 
 Summing $P_{\text{implied}}$ across each team's regular-season games yields **Spread-Implied Expected Wins**, and $\text{Expectations Gap} = \text{Actual Wins} - \text{Implied Wins}$.
 
