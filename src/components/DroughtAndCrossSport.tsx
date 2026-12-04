@@ -69,7 +69,7 @@ export default function DroughtAndCrossSport({ summary, crossSport }: Props) {
 
         <div className="lg:col-span-7 min-w-0 bg-[#131519] border border-white/10 rounded-lg p-6">
           <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#9CA3AF] mb-2">
-            Cross-Sport Drought Comparison (Active Through 2026)
+            Cross-Sport Drought Comparison (Active Droughts)
           </p>
           <p className="text-sm text-[#D1D5DB] mb-6 leading-relaxed">
             By raw seasons without a title, Dallas trails historic multi-generation droughts in baseball, hockey, and basketball—yet mirrors Toronto’s pattern of regular-season contention paired with early postseason collapses.

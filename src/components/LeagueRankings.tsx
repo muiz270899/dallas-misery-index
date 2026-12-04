@@ -69,7 +69,7 @@ export default function LeagueRankings({ teams }: Props) {
         <p className="text-sm text-[#9CA3AF] max-w-md leading-relaxed">
           Cleveland and Detroit accumulate more total pain from sheer loss volume. Dallas ranks{' '}
           <span className="font-mono-tabular text-[#F3F0EA] font-semibold">#9 in average pain per loss (43.9)</span> and{' '}
-          <span className="font-mono-tabular text-[#EF4444] font-semibold">leads the NFL in 10-win seasons (9) without a Conference Championship</span>.
+          <span className="font-mono-tabular text-[#EF4444] font-semibold">leads the NFL in 10-win seasons (9) without a Conference Championship among teams with zero title-game appearances since 2000</span>.
         </p>
       </div>
 

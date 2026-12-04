@@ -191,7 +191,7 @@ export default function SeasonSufferingChart({ seasons, totalPain, teams }: Prop
             <div className="flex justify-between py-1.5 border-b border-white/5">
               <dt className="text-[#9CA3AF]">Regular Season Record</dt>
               <dd className="font-mono-tabular font-semibold text-[#F3F0EA]">
-                {active.wins}–{active.losses}
+                {active.wins - (active.ties ?? 0) / 2}–{active.losses}
                 {active.ties > 0 ? `–${active.ties}` : ''}
               </dd>
             </div>
