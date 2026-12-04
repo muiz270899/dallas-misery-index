@@ -10,7 +10,7 @@ export default defineConfig(() => {
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
+      // "/src/assets/images/..." still resolve
       // in production builds. Do not remove.
       {
         name: 'copy-unbundled-src-assets',
