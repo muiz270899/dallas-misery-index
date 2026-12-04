@@ -91,8 +91,8 @@ export default function App() {
                 How Miserable Has It Been to Love the Dallas Cowboys?
               </h1>
               <p className="text-sm sm:text-lg text-[#D1D5DB] max-w-2xl leading-relaxed">
-                Ranked <span className="font-mono-tabular text-[#F3F0EA] font-semibold">#{summary.pain_rank} of 32</span> in raw loss volume,{' '}
-                <span className="font-mono-tabular text-[#EF4444] font-semibold">#1 in unfulfilled contention</span>: 224.5 regular-season wins, 9 ten-win seasons, 10 playoff exits, and zero NFC Championship appearances since 1995.
+                Ranked <span className="font-mono-tabular text-[#F3F0EA] font-semibold">#{summary.pain_rank} of 32</span> in total suffering,{' '}
+                <span className="font-mono-tabular text-[#EF4444] font-semibold">#1 in unfulfilled contention among franchises with zero Conference Championship appearances since 2000</span>: 224.5 regular-season wins, 9 ten-win seasons, 10 playoff exits, and zero NFC Championship appearances since 1995.
               </p>
             </div>
 
@@ -240,6 +240,9 @@ export default function App() {
               </ul>
               <p className="text-xs text-[#9CA3AF] mt-4 leading-relaxed">
                 Dataset coverage: {data.meta.seasons_range} ({data.meta.games_analyzed.toLocaleString()} completed games; {data.meta.pbp_games_matched.toLocaleString()} matched play-by-play files; 2 non-Dallas 2000 games without play-by-play data use spread-implied win probability fallback).
+              </p>
+              <p className="text-xs text-[#9CA3AF] mt-2 leading-relaxed">
+                Opponent names use each franchise's current name (for example, Washington Commanders for the franchise that played as the Redskins in 2005).
               </p>
             </div>
           </div>
